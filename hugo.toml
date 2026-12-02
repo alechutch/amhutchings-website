@@ -11,3 +11,15 @@ ShowReadingTime = true
 ShowBreadCrumbs = true
 ShowCodeCopyButtons = true
 defaultTheme = "auto"
+
+[[menu.main]]
+identifier = "about"
+name = "About"
+url = "/about/"
+weight = 10
+
+[[menu.main]]
+identifier = "blog"
+name = "Blog"
+url = "/posts/"
+weight = 20
