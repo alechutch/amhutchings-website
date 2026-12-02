@@ -1,0 +1,13 @@
+baseURL = "https://amhutchings.co.uk/"
+languageCode = "en-gb"
+title = "A M Hutchings Research & Consulting"
+theme = "PaperMod"
+
+[pagination]
+pagerSize = 5
+
+[params]
+ShowReadingTime = true
+ShowBreadCrumbs = true
+ShowCodeCopyButtons = true
+defaultTheme = "auto"
